@@ -28,10 +28,10 @@
   - [x] Write Tests for Timer Controls
   - [x] Implement Start/Stop toggle button
   - [x] Implement Reset button
-- [ ] Task: Implement Time Input (Dropdown and Custom)
-  - [ ] Write Tests for Time Input
-  - [ ] Implement dropdown for presets (5s, 30s, 1m)
-  - [ ] Implement custom time input field with validation
+- [x] Task: Implement Time Input (Dropdown and Custom) (9a67979)
+  - [x] Write Tests for Time Input
+  - [x] Implement dropdown for presets (5s, 30s, 1m)
+  - [x] Implement custom time input field with validation
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: UI Components Implementation' (Protocol in workflow.md)
 
 ## Phase 4: Integration and Polish
