@@ -11,10 +11,10 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Infrastructure' (Protocol in workflow.md)
 
 ## Phase 2: Core Timer State and Logic
-- [ ] Task: Implement timer state management
-  - [ ] Write Tests for timer store/logic
-  - [ ] Implement timer store (current time, remaining time, status)
-  - [ ] Implement start, stop, and reset functions
+- [x] Task: Implement timer state management (b2981f0)
+  - [x] Write Tests for timer store/logic
+  - [x] Implement timer store (current time, remaining time, status)
+  - [x] Implement start, stop, and reset functions
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Timer State and Logic' (Protocol in workflow.md)
 
 ## Phase 3: UI Components Implementation
