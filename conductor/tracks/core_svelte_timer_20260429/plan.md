@@ -24,10 +24,10 @@
 - [x] Task: Implement Visual Progress Indicator (4702407)
   - [x] Write Tests for Visual Progress Indicator
   - [x] Implement SVG-based circular progress ring
-- [ ] Task: Implement Timer Controls
-  - [ ] Write Tests for Timer Controls
-  - [ ] Implement Start/Stop toggle button
-  - [ ] Implement Reset button
+- [x] Task: Implement Timer Controls (ef7fade)
+  - [x] Write Tests for Timer Controls
+  - [x] Implement Start/Stop toggle button
+  - [x] Implement Reset button
 - [ ] Task: Implement Time Input (Dropdown and Custom)
   - [ ] Write Tests for Time Input
   - [ ] Implement dropdown for presets (5s, 30s, 1m)
