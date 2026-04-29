@@ -55,7 +55,7 @@ npm run build
 
 ```bash
 docker build -t timer-app .
-docker run -p 8080:80 timer-app
+docker run -p 8080:8080 timer-app
 ```
 
 Then open `http://localhost:8080` in your browser.
