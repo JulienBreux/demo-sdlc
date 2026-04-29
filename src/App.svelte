@@ -4,6 +4,13 @@
   import TimerControls from './lib/TimerControls.svelte'
   import TimeInput from './lib/TimeInput.svelte'
   import { timer } from './lib/timer'
+  import { playBeep } from './lib/audio'
+
+  $effect(() => {
+    if ($timer.status === 'finished') {
+      playBeep();
+    }
+  });
 </script>
 
 <main class="min-h-screen flex items-center justify-center bg-gray-50 p-4 font-sans">
