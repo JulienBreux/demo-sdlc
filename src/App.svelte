@@ -43,7 +43,7 @@
     </div>
 
     <footer class="text-[10px] text-gray-300 uppercase tracking-[0.2em] mt-2">
-      Svelte 5 &bull; TypeScript &bull; Tailwind
+      By Julien Breux with &lt;3
     </footer>
   </div>
 </main>
