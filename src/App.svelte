@@ -6,21 +6,43 @@
   import { timer } from './lib/timer'
 </script>
 
-<main class="min-h-screen flex items-center justify-center bg-gray-50 p-4">
-  <div class="bg-white p-8 rounded-3xl shadow-xl flex flex-col items-center gap-8 max-w-sm w-full">
-    <h1 class="text-2xl font-bold text-gray-800">Timer</h1>
+<main class="min-h-screen flex items-center justify-center bg-gray-50 p-4 font-sans">
+  <div class="bg-white p-10 rounded-[2.5rem] shadow-2xl flex flex-col items-center gap-10 max-w-sm w-full border border-gray-100">
+    <header class="text-center">
+      <h1 class="text-3xl font-black text-gray-900 tracking-tight">Timer</h1>
+      <p class="text-gray-500 text-sm mt-1">Simple. Fast. Reliable.</p>
+    </header>
 
-    <ProgressRing 
-      remainingTime={$timer.remainingTime} 
-      duration={$timer.duration}
-      size={250}
-      color={$timer.status === 'finished' ? 'text-red-500' : 'text-blue-500'}
-    >
-      <TimerDisplay seconds={$timer.remainingTime} />
-    </ProgressRing>
+    <div class="relative group">
+      <ProgressRing 
+        remainingTime={$timer.remainingTime} 
+        duration={$timer.duration}
+        size={280}
+        stroke={12}
+        color={$timer.status === 'finished' ? 'text-red-500' : 'text-indigo-600'}
+      >
+        <div class="flex flex-col items-center">
+          <TimerDisplay seconds={$timer.remainingTime} />
+          <span class="text-xs font-bold uppercase tracking-widest text-gray-400 mt-2">{$timer.status}</span>
+        </div>
+      </ProgressRing>
+    </div>
 
-    <TimeInput />
+    <div class="w-full space-y-6">
+      <TimeInput />
+      <div class="flex justify-center pt-2">
+        <TimerControls />
+      </div>
+    </div>
 
-    <TimerControls />
+    <footer class="text-[10px] text-gray-300 uppercase tracking-[0.2em] mt-2">
+      Svelte 5 &bull; TypeScript &bull; Tailwind
+    </footer>
   </div>
 </main>
+
+<style>
+  :global(body) {
+    @apply bg-gray-50;
+  }
+</style>

@@ -2,9 +2,16 @@ import { render, screen } from '@testing-library/svelte'
 import App from './App.svelte'
 import { expect, test } from 'vitest'
 
-test('renders app component', () => {
+test('renders all core components', () => {
   render(App)
-  // Vite template App.svelte usually contains "Vite + Svelte"
-  // Let's just check if it renders something
-  expect(document.body).toBeDefined()
+  expect(screen.getByText('Timer')).toBeDefined()
+  expect(screen.getByRole('combobox')).toBeDefined()
+  expect(screen.getByPlaceholderText('Custom seconds')).toBeDefined()
+  expect(screen.getByText('Start')).toBeDefined()
+  expect(screen.getByText('Reset')).toBeDefined()
+})
+
+test('timer display is present', () => {
+  render(App)
+  expect(screen.getByText('00:00')).toBeDefined()
 })
