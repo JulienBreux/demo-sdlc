@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Update Docker port to 8080**
+- [x] **Track: Update Docker port to 8080**
   *Link: [./tracks/docker_port_8080/](./tracks/docker_port_8080/)*
