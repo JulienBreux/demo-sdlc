@@ -2,6 +2,7 @@
   import svelteLogo from './assets/svelte.svg'
   import viteLogo from '/vite.svg'
   import Counter from './lib/Counter.svelte'
+  import { timer } from './lib/timer'
 </script>
 
 <main>
@@ -14,6 +15,15 @@
     </a>
   </div>
   <h1 class="text-3xl font-bold underline">Vite + Svelte</h1>
+
+  <div class="p-4 bg-gray-100 rounded my-4">
+    <p>Timer Status: {$timer.status}</p>
+    <p>Remaining: {$timer.remainingTime}s</p>
+    <button class="bg-blue-500 text-white px-2 py-1 rounded" on:click={() => timer.setTime(5)}>Set 5s</button>
+    <button class="bg-green-500 text-white px-2 py-1 rounded" on:click={() => timer.start()}>Start</button>
+    <button class="bg-red-500 text-white px-2 py-1 rounded" on:click={() => timer.stop()}>Stop</button>
+    <button class="bg-gray-500 text-white px-2 py-1 rounded" on:click={() => timer.reset()}>Reset</button>
+  </div>
 
   <div class="card">
     <Counter />
