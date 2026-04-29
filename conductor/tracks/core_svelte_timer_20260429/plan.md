@@ -10,12 +10,12 @@
   - [x] Create Nginx configuration
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Infrastructure' (Protocol in workflow.md)
 
-## Phase 2: Core Timer State and Logic
+## Phase 2: Core Timer State and Logic [checkpoint: 9b8da5a]
 - [x] Task: Implement timer state management (b2981f0)
   - [x] Write Tests for timer store/logic
   - [x] Implement timer store (current time, remaining time, status)
   - [x] Implement start, stop, and reset functions
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Timer State and Logic' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Core Timer State and Logic' (Protocol in workflow.md)
 
 ## Phase 3: UI Components Implementation
 - [ ] Task: Implement Central Timer Display
