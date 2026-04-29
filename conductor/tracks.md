@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [~] **Track: Build core Svelte timer application and Dockerize**
+- [x] **Track: Build core Svelte timer application and Dockerize**
   *Link: [./tracks/core_svelte_timer_20260429/](./tracks/core_svelte_timer_20260429/)*
