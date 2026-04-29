@@ -4,10 +4,10 @@
 - [x] Task: Initialize Svelte + Vite project with TypeScript and Tailwind CSS (3e6c838)
   - [x] Initialize project structure
   - [x] Configure Tailwind CSS
-- [ ] Task: Set up Docker configuration
-  - [ ] Create `Dockerfile` with multi-stage build (Node for build, Nginx for serving)
-  - [ ] Create `.dockerignore`
-  - [ ] Create Nginx configuration
+- [x] Task: Set up Docker configuration (3ce1cdf)
+  - [x] Create `Dockerfile` with multi-stage build (Node for build, Nginx for serving)
+  - [x] Create `.dockerignore`
+  - [x] Create Nginx configuration
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Setup and Infrastructure' (Protocol in workflow.md)
 
 ## Phase 2: Core Timer State and Logic
